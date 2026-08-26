@@ -9,15 +9,14 @@ test_snapshots/
 .stellar
 
 # env
-.env
 
 # editor / OS
 .DS_Store
 *.swp
 *.swo
-.vscode/
 .idea/
 
 # deploy script dependencies (scripts/)
 node_modules/
 package-lock.json
+config.bat
